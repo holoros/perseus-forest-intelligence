@@ -47,9 +47,10 @@ const MAP_BINS = [
   { id:"structure", label:"Forest structure",
     layers:[["fortype_2022","Forest type"],["canopy_height","Canopy height (m)"],
             ["rd_treemap","Relative density"],["sdimax_treemap","SDI max (Reineke)"],
-            ["gedi_agbd","GEDI biomass (Mg ha⁻¹)"],["asym_agb","Asymptotic AGB (max)"],
-            ["climate_stress","Climate Site Productivity Index (CSPI)"],["csi","Climate Site Index (CSI)"],
-            ["csi_2030","CSI · 2030"],["csi_2060","CSI · 2060"],["csi_2090","CSI · 2090"],
+            ["gedi_agbd","GEDI biomass (Mg ha⁻¹)"],["asym_agb","Asymptotic AGB (max)"],
+            ["climate_stress","Climate Site Productivity Index (CSPI)"],
+            // CSI and CSI 2030/2060/2090 hidden: conus_csi.png is one flat colour and the
+            // projection rasters are not in public/raster. Restore after re-rendering.
             ["bgi","Bioclimatic Growth Index (BGI)"]] },
   { id:"landowner", label:"Landowner",
     layers:[["ownership","Ownership group"]] },
@@ -249,7 +250,7 @@ const CONUS_LEGENDS = {
     // Lancet sequential
     ramp: ["#00468b","#0099b4","#42b540","#edc000","#ed0000"],
     lo: "low", mid: "mid", hi: "high",
-    note: "Weiskittel & coauthors v2NEfix",
+    note: "Weiskittel & coauthors v2NEfix. Much of the East sits at the top of this colour scale.",
   },
   csi: {
     title: "CSI · climate site index (1 km)",
